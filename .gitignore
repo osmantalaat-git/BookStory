@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+frontEnd/frontend/node_modules/
+
+# env / secrets
+.env
+.env.local
+.env.*.local
+
+# uploads
+images/*
+!images/.gitkeep
+
+# logs / cache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+*.log
+
+# build
+frontEnd/frontend/build/
+dist/
+coverage/
+
+# IDE
+.idea/
+.vscode/
+*.swp

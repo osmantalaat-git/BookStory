@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  margin: 0;
+
+  font-family: 'inter' ,sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+button{
+  background: #F86D72;
+  color:white;
+  border-radius: 17px;
+  padding: 10px;
+  width: 100px;
+  transition: 0,3s;
+}
+
+button:hover{
+  background-color: #dd6165;
+}
+
+/* Menu close: icon control, not primary CTA button */
+button.header-icon-only {
+  background: transparent;
+  color: inherit;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 0;
+}
+button.header-icon-only:hover {
+  background-color: rgba(0, 0, 0, 0.06);
+}
+h3{
+  font-size: 24px;
+  padding: 6px;
+  position: relative;
+  font-weight: bold;
+
+}
+
+h3::before {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  left: 0px;
+  background-color: #F86D72;
+  width: 130px;
+  height: 3px;
+  background: red;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
